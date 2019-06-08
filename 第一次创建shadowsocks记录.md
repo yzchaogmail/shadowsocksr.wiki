@@ -20,7 +20,7 @@ AttributeError: /usr/local/ssl/lib/libcrypto.so.1.1: undefined symbol: EVP_CIPHE
 shadowsocks start failed
 
 **解决方法 ：**
-1. vim /usr/local/lib/python3.5/dist-packages/shadowsocks/crypto/openssl.py
+1. vim /usr/local/lib/python2.7/dist-packages/shadowsocks/crypto/openssl.py
 1. :%s/cleanup/reset/
 1. :x
 * openssl.py路径不同根据报错路径而定
