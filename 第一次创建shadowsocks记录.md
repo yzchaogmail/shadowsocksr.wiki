@@ -28,3 +28,10 @@ shadowsocks start failed
 **概要说明**  
 替换文中libcrypto.EVP_CIPHER_CTX_cleanup.argtypes 为libcrypto.EVP_CIPHER_CTX_reset.argtypes 共两处，并保存  
 详细参考链接：[解决cleanup没有定义错误](https://kionf.com/2016/12/15/errornote-ss/)
+
+
+**5. 其他掉坑记录：**
+1. 默认选择aws爱尔兰region，速度慢的像蜗牛；
+2. 再次选择香港region，aws-console页面基本上无法打开，放弃；
+3. 再选择日本region，创建ec2后，无法ssh、无法ping；
+4. mate20pro/emui 9.0默认将杀死后台进程，shadowsocks进程很快就被杀死。
