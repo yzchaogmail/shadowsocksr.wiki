@@ -1,0 +1,30 @@
+**1. 试用aws-ec2**  
+* aws新加坡region，免费试用720小时ec2
+* 参考地址：[新加坡ec2实例](https://ap-southeast-1.console.aws.amazon.com/ec2/v2/home?region=ap-southeast-1#Instances:sort=instanceId)
+
+**2. 安装pip和shadowsocks**  
+* sudo apt-get purge --auto-remove python-pip
+* sudo apt-get update
+* sudo apt-get -y install python-pip
+* sudo pip install shadowsocks
+
+**3. 启动和配置shadowsocks**  
+* ulimit -n 51200
+* echo 3 > /proc/sys/net/ipv4/tcp_fastopen
+* ssserver -p [PORT] -k [PASSWORD] -m rc4-md5 --user nobody -d start
+
+**4. 错误解决办法undefined symbol: EVP_CIPHER_CTX_cleanup：**
+
+**现象：**
+AttributeError: /usr/local/ssl/lib/libcrypto.so.1.1: undefined symbol: EVP_CIPHER_CTX_cleanup
+shadowsocks start failed
+
+**解决方法 ：**
+1. vim /usr/local/lib/python3.5/dist-packages/shadowsocks/crypto/openssl.py
+1. :%s/cleanup/reset/
+1. :x
+* openssl.py路径不同根据报错路径而定
+
+**概要说明**  
+替换文中libcrypto.EVP_CIPHER_CTX_cleanup.argtypes 为libcrypto.EVP_CIPHER_CTX_reset.argtypes 共两处，并保存  
+详细参考链接：[解决cleanup没有定义错误](https://kionf.com/2016/12/15/errornote-ss/)
