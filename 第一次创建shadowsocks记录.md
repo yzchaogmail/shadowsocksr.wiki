@@ -12,6 +12,7 @@
 * ulimit -n 51200
 * echo 3 > /proc/sys/net/ipv4/tcp_fastopen
 * ssserver -p [PORT] -k [PASSWORD] -m rc4-md5 --user nobody -d start
+* 防火墙放行[PORT] //20190914 16:16补充
 
 **4. 错误解决办法undefined symbol: EVP_CIPHER_CTX_cleanup：**
 
