@@ -6,3 +6,5 @@
 **步骤** ： 参考 [第一次创建shadowsocks记录](https://github.com/yzchaogmail/shadowsocksr/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9B%E5%BB%BAshadowsocks%E8%AE%B0%E5%BD%95)  
 # 补充步骤：需要将shadowsocks监听的端口号放通防火墙。
 ### 实际测试比aws-ec2的速度快多了。pornhub浏览毫无压力
+
+**20190919 22:30-23:30，发现原ip被墙，更换IP解决。不知道为什么一定要通过Wi-Fi引流一下才可以**
