@@ -41,3 +41,6 @@ shadowsocks start failed
 2. 再次选择香港region，aws-console页面基本上无法打开，放弃；
 3. 再选择日本region，创建ec2后，无法ssh、无法ping；
 4. mate20pro/emui 9.0默认将杀死后台进程，shadowsocks进程很快就被杀死。
+
+
+### 20191002 16:15认为速度过慢-价格过高-删除实例-使用azure-ecs-japan-2替代
